@@ -1,0 +1,78 @@
+{
+  "test_0.15_Random_Forest": {
+    "n_estimators": 120,
+    "max_depth": 3,
+    "min_samples_split": 2,
+    "min_samples_leaf": 7,
+    "max_features": 0.6,
+    "class_weight": null
+  },
+  "test_0.15_XGBoost": {
+    "n_estimators": 160,
+    "max_depth": 2,
+    "learning_rate": 0.023571419625354813,
+    "min_child_weight": 8,
+    "subsample": 0.9879712115760958,
+    "colsample_bytree": 0.9329390718407614,
+    "reg_alpha": 0.013389279116695478,
+    "reg_lambda": 0.16313360500553714,
+    "scale_pos_weight": 1.0
+  },
+  "test_0.20_Random_Forest": {
+    "n_estimators": 120,
+    "max_depth": 12,
+    "min_samples_split": 12,
+    "min_samples_leaf": 3,
+    "max_features": 0.6,
+    "class_weight": null
+  },
+  "test_0.20_XGBoost": {
+    "n_estimators": 160,
+    "max_depth": 2,
+    "learning_rate": 0.023571419625354813,
+    "min_child_weight": 8,
+    "subsample": 0.9879712115760958,
+    "colsample_bytree": 0.9329390718407614,
+    "reg_alpha": 0.013389279116695478,
+    "reg_lambda": 0.16313360500553714,
+    "scale_pos_weight": 1.0
+  },
+  "test_0.25_Random_Forest": {
+    "n_estimators": 120,
+    "max_depth": 12,
+    "min_samples_split": 12,
+    "min_samples_leaf": 3,
+    "max_features": 0.6,
+    "class_weight": null
+  },
+  "test_0.25_XGBoost": {
+    "n_estimators": 160,
+    "max_depth": 2,
+    "learning_rate": 0.023571419625354813,
+    "min_child_weight": 8,
+    "subsample": 0.9879712115760958,
+    "colsample_bytree": 0.9329390718407614,
+    "reg_alpha": 0.013389279116695478,
+    "reg_lambda": 0.16313360500553714,
+    "scale_pos_weight": 1.0
+  },
+  "test_0.30_Random_Forest": {
+    "n_estimators": 120,
+    "max_depth": 3,
+    "min_samples_split": 2,
+    "min_samples_leaf": 7,
+    "max_features": 0.6,
+    "class_weight": null
+  },
+  "test_0.30_XGBoost": {
+    "n_estimators": 160,
+    "max_depth": 2,
+    "learning_rate": 0.041829857576900144,
+    "min_child_weight": 3,
+    "subsample": 0.8096244944759625,
+    "colsample_bytree": 0.9248115864875548,
+    "reg_alpha": 0.005477562363971304,
+    "reg_lambda": 1.315288632001151,
+    "scale_pos_weight": 1.0
+  }
+}

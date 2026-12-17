@@ -1,3 +1,0 @@
-Model,Batch rows,Median batch inference (ms),Median single-row inference (ms),Serialised Python model (KiB)
-Random Forest,776,10.136270999964836,5.018315000029361,799.1376953125
-XGBoost,776,1.2919404999820472,0.44970399994781474,142.283203125
